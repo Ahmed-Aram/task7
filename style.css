@@ -1,0 +1,60 @@
+.box{
+    background-color: #F5F5F5;
+    padding: 20px;
+    width: 300px;
+    position: relative;
+    animation-name: slide;
+    animation-duration: 2s;
+    animation-timing-function:linear;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    color: white;
+}
+@keyframes slide {
+
+    0%{
+        transform: translate(0,0);
+        background-color:black;
+    }
+
+    25%{
+        transform: translate(300px,0);
+        background-color: blue;
+    }
+
+    50%{
+        transform: translate(300px,300px);
+        background-color: blueviolet;
+    }
+
+    75%{
+        transform: translate(0,300px);
+        background-color: yellow;
+    }
+
+    100%{
+        transform: translate(0,0);
+        background-color:green ;
+    }
+
+}
+
+i{
+    position: absolute;
+    right: 15px;
+}
+.one::after{
+    content: "!";
+}
+.two::after{
+    content: ".";
+}
+.box::before{
+    content: "";
+    background-color: red;
+    height: 100%;
+    width: 3px;
+    position: absolute;
+    top: 0;
+    left: -2px;
+}
